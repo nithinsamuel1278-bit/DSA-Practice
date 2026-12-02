@@ -5,7 +5,7 @@ My solutions to LeetCode problems.
 <!-- stats:start -->
 | Easy | Medium | Hard | Total |
 |:---:|:---:|:---:|:---:|
-| 9 | 0 | 0 | 9 |
+| 10 | 0 | 0 | 10 |
 <!-- stats:end -->
 
 ## Problems
@@ -22,4 +22,5 @@ My solutions to LeetCode problems.
 | 2469 | [Convert the Temperature](https://leetcode.com/problems/convert-the-temperature/) | Easy | Math | [Python](Easy/2469-convert-the-temperature/solution.py) |
 | 2520 | [Count the Digits That Divide a Number](https://leetcode.com/problems/count-the-digits-that-divide-a-number/) | Easy | Math | [Python](Easy/2520-count-the-digits-that-divide-a-number/solution.py) |
 | 2806 | [Account Balance After Rounded Purchase](https://leetcode.com/problems/account-balance-after-rounded-purchase/) | Easy | Math | [Python](Easy/2806-account-balance-after-rounded-purchase/solution.py) |
+| 3131 | [Find the Integer Added to Array I](https://leetcode.com/problems/find-the-integer-added-to-array-i/) | Easy | Array | [Python](Easy/3131-find-the-integer-added-to-array-i/solution.py) |
 <!-- problems:end -->
