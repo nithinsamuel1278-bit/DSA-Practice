@@ -5,7 +5,7 @@ My solutions to LeetCode problems.
 <!-- stats:start -->
 | Easy | Medium | Hard | Total |
 |:---:|:---:|:---:|:---:|
-| 10 | 0 | 0 | 10 |
+| 11 | 0 | 0 | 11 |
 <!-- stats:end -->
 
 ## Problems
@@ -21,6 +21,7 @@ My solutions to LeetCode problems.
 | 2235 | [Add Two Integers](https://leetcode.com/problems/add-two-integers/) | Easy | Math | [Python](Easy/2235-add-two-integers/solution.py) |
 | 2469 | [Convert the Temperature](https://leetcode.com/problems/convert-the-temperature/) | Easy | Math | [Python](Easy/2469-convert-the-temperature/solution.py) |
 | 2520 | [Count the Digits That Divide a Number](https://leetcode.com/problems/count-the-digits-that-divide-a-number/) | Easy | Math | [Python](Easy/2520-count-the-digits-that-divide-a-number/solution.py) |
+| 2652 | [Sum Multiples](https://leetcode.com/problems/sum-multiples/) | Easy | Math | [Python](Easy/2652-sum-multiples/solution.py) |
 | 2806 | [Account Balance After Rounded Purchase](https://leetcode.com/problems/account-balance-after-rounded-purchase/) | Easy | Math | [Python](Easy/2806-account-balance-after-rounded-purchase/solution.py) |
 | 3131 | [Find the Integer Added to Array I](https://leetcode.com/problems/find-the-integer-added-to-array-i/) | Easy | Array | [Python](Easy/3131-find-the-integer-added-to-array-i/solution.py) |
 <!-- problems:end -->
