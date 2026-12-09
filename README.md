@@ -5,7 +5,7 @@ My solutions to LeetCode problems.
 <!-- stats:start -->
 | Easy | Medium | Hard | Total |
 |:---:|:---:|:---:|:---:|
-| 15 | 0 | 0 | 15 |
+| 16 | 0 | 0 | 16 |
 <!-- stats:end -->
 
 ## Problems
@@ -16,6 +16,7 @@ My solutions to LeetCode problems.
 | 0202 | [Happy Number](https://leetcode.com/problems/happy-number/) | Easy | Hash Table, Math, Two Pointers, Floyd's Cycle Finding Algorithm | [Python](Easy/0202-happy-number/solution.py) |
 | 0349 | [Intersection of Two Arrays](https://leetcode.com/problems/intersection-of-two-arrays/) | Easy | Array, Hash Table, Two Pointers, Binary Search, Sorting | [Python](Easy/0349-intersection-of-two-arrays/solution.py) |
 | 0507 | [Perfect Number](https://leetcode.com/problems/perfect-number/) | Easy | Math | [Python](Easy/0507-perfect-number/solution.py) |
+| 0509 | [Fibonacci Number](https://leetcode.com/problems/fibonacci-number/) | Easy | Math, Dynamic Programming, Recursion, Memoization | [Python](Easy/0509-fibonacci-number/solution.py) |
 | 0989 | [Add to Array-Form of Integer](https://leetcode.com/problems/add-to-array-form-of-integer/) | Easy | Array, Math | [Python](Easy/0989-add-to-array-form-of-integer/solution.py) |
 | 1108 | [Defanging an IP Address](https://leetcode.com/problems/defanging-an-ip-address/) | Easy | String | [Python](Easy/1108-defanging-an-ip-address/solution.py) |
 | 1342 | [Number of Steps to Reduce a Number to Zero](https://leetcode.com/problems/number-of-steps-to-reduce-a-number-to-zero/) | Easy | Math, Bit Manipulation | [Python](Easy/1342-number-of-steps-to-reduce-a-number-to-zero/solution.py) |
