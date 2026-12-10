@@ -5,7 +5,7 @@ My solutions to LeetCode problems.
 <!-- stats:start -->
 | Easy | Medium | Hard | Total |
 |:---:|:---:|:---:|:---:|
-| 16 | 0 | 0 | 16 |
+| 17 | 0 | 0 | 17 |
 <!-- stats:end -->
 
 ## Problems
@@ -24,6 +24,7 @@ My solutions to LeetCode problems.
 | 1688 | [Count of Matches in Tournament](https://leetcode.com/problems/count-of-matches-in-tournament/) | Easy | Math, Simulation | [Python](Easy/1688-count-of-matches-in-tournament/solution.py) |
 | 2011 | [Final Value of Variable After Performing Operations](https://leetcode.com/problems/final-value-of-variable-after-performing-operations/) | Easy | Array, String, Simulation | [Python](Easy/2011-final-value-of-variable-after-performing-operations/solution.py) |
 | 2235 | [Add Two Integers](https://leetcode.com/problems/add-two-integers/) | Easy | Math | [Python](Easy/2235-add-two-integers/solution.py) |
+| 2363 | [Merge Similar Items](https://leetcode.com/problems/merge-similar-items/) | Easy | Array, Hash Table, Sorting, Ordered Set | [Python](Easy/2363-merge-similar-items/solution.py) |
 | 2469 | [Convert the Temperature](https://leetcode.com/problems/convert-the-temperature/) | Easy | Math | [Python](Easy/2469-convert-the-temperature/solution.py) |
 | 2520 | [Count the Digits That Divide a Number](https://leetcode.com/problems/count-the-digits-that-divide-a-number/) | Easy | Math | [Python](Easy/2520-count-the-digits-that-divide-a-number/solution.py) |
 | 2652 | [Sum Multiples](https://leetcode.com/problems/sum-multiples/) | Easy | Math | [Python](Easy/2652-sum-multiples/solution.py) |
