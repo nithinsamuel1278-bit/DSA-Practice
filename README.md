@@ -5,7 +5,7 @@ My solutions to LeetCode problems.
 <!-- stats:start -->
 | Easy | Medium | Hard | Total |
 |:---:|:---:|:---:|:---:|
-| 23 | 0 | 0 | 23 |
+| 24 | 0 | 0 | 24 |
 <!-- stats:end -->
 
 ## Problems
@@ -36,4 +36,5 @@ My solutions to LeetCode problems.
 | 3131 | [Find the Integer Added to Array I](https://leetcode.com/problems/find-the-integer-added-to-array-i/) | Easy | Array | [Python](Easy/3131-find-the-integer-added-to-array-i/solution.py) |
 | 3330 | [Find the Original Typed String I](https://leetcode.com/problems/find-the-original-typed-string-i/) | Easy | String | [Python](Easy/3330-find-the-original-typed-string-i/solution.py) |
 | 3823 | [Reverse Letters Then Special Characters in a String](https://leetcode.com/problems/reverse-letters-then-special-characters-in-a-string/) | Easy | Two Pointers, String, Simulation | [Python](Easy/3823-reverse-letters-then-special-characters-in-a-string/solution.py) |
+| 3884 | [First Matching Character From Both Ends](https://leetcode.com/problems/first-matching-character-from-both-ends/) | Easy | Two Pointers, String | [Python](Easy/3884-first-matching-character-from-both-ends/solution.py) |
 <!-- problems:end -->
