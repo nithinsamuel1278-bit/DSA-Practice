@@ -5,7 +5,7 @@ My solutions to LeetCode problems.
 <!-- stats:start -->
 | Easy | Medium | Hard | Total |
 |:---:|:---:|:---:|:---:|
-| 25 | 0 | 0 | 25 |
+| 26 | 0 | 0 | 26 |
 <!-- stats:end -->
 
 ## Problems
@@ -20,6 +20,7 @@ My solutions to LeetCode problems.
 | 0507 | [Perfect Number](https://leetcode.com/problems/perfect-number/) | Easy | Math | [Python](Easy/0507-perfect-number/solution.py) |
 | 0509 | [Fibonacci Number](https://leetcode.com/problems/fibonacci-number/) | Easy | Math, Dynamic Programming, Recursion, Memoization | [Python](Easy/0509-fibonacci-number/solution.py) |
 | 0867 | [Transpose Matrix](https://leetcode.com/problems/transpose-matrix/) | Easy | Array, Matrix, Simulation | [Python](Easy/0867-transpose-matrix/solution.py) |
+| 0892 | [Surface Area of 3D Shapes](https://leetcode.com/problems/surface-area-of-3d-shapes/) | Easy | Array, Math, Geometry, Matrix | [Python](Easy/0892-surface-area-of-3d-shapes/solution.py) |
 | 0917 | [Reverse Only Letters](https://leetcode.com/problems/reverse-only-letters/) | Easy | Two Pointers, String | [Python](Easy/0917-reverse-only-letters/solution.py) |
 | 0989 | [Add to Array-Form of Integer](https://leetcode.com/problems/add-to-array-form-of-integer/) | Easy | Array, Math | [Python](Easy/0989-add-to-array-form-of-integer/solution.py) |
 | 1108 | [Defanging an IP Address](https://leetcode.com/problems/defanging-an-ip-address/) | Easy | String | [Python](Easy/1108-defanging-an-ip-address/solution.py) |
